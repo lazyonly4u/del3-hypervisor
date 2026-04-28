@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Hypervisor-del-3/1.0.0": {
+        "runtime": {
+          "Hypervisor-del-3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Hypervisor-del-3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

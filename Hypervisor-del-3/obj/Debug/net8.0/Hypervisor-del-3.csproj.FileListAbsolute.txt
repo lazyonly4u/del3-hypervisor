@@ -1,0 +1,14 @@
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\bin\Debug\net8.0\Hypervisor-del-3.exe
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\bin\Debug\net8.0\Hypervisor-del-3.deps.json
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\bin\Debug\net8.0\Hypervisor-del-3.runtimeconfig.json
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\bin\Debug\net8.0\Hypervisor-del-3.dll
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\bin\Debug\net8.0\Hypervisor-del-3.pdb
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\Hypervisor-del-3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\Hypervisor-del-3.AssemblyInfoInputs.cache
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\Hypervisor-del-3.AssemblyInfo.cs
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\Hypervisor-del-3.csproj.CoreCompileInputs.cache
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\Hypervisor-del-3.dll
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\refint\Hypervisor-del-3.dll
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\Hypervisor-del-3.pdb
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\Hypervisor-del-3.genruntimeconfig.cache
+C:\Users\tanus\Comptec2\Hypervisor-del-3\Hypervisor-del-3\obj\Debug\net8.0\ref\Hypervisor-del-3.dll
